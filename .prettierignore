@@ -1,0 +1,38 @@
+# deps & caches
+node_modules
+.pnpm-store
+.turbo
+.cache
+
+# build outputs
+.next
+out
+dist
+build
+coverage
+*.tsbuildinfo
+
+# locks & generated
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+next-env.d.ts
+
+# env & local
+.env
+.env.*
+!.env.example
+
+# misc
+*.min.js
+*.min.css
+public/**
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.webp
+**/*.svg
+**/*.ico
+**/*.woff
+**/*.woff2

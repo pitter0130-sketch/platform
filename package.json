@@ -1,0 +1,28 @@
+{
+  "name": "@micro-ky/platform",
+  "version": "0.0.1",
+  "private": true,
+  "description": "私有包源码仓。@micro-ky/shared 是内核，其余目录是可选子包；新能力在 packages/ 下加目录，再发布到 Verdaccio（见同级 verdaccio/）。",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "编译": "pnpm build [-- --name=shared] [-- --all]；默认只编有改动的包；--name 强制编指定包；--all 全量",
+    "build": "node ./scripts/build.mjs",
+    "addPkg": "node ./scripts/add-pkg.mjs",
+    "rmPkg": "node ./scripts/remove-pkg.mjs",
+    "新增子应用": "推荐：全局 create-h5-sub --name=vip；本仓也可 pnpm addSub -- --name=vip（转发到 @micro-ky/create-h5-sub）。挂载：h5-main pnpm register-sub",
+    "addSub": "node ./scripts/add-sub.mjs",
+    "发布": "pnpm release [-- --target=local|prod] [-- --name=shared]；默认 local；先按同样范围 build；prod 需 VERDACCIO_PASSWORD。本地源：同级 verdaccio/ pnpm start",
+    "release": "node ./scripts/release.mjs",
+    "check:versions": "node ./scripts/check-versions.mjs",
+    "run:all": "node ./scripts/run-all.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  },
+  "volta": {
+    "node": "24.18.0",
+    "pnpm": "9.15.9"
+  }
+}

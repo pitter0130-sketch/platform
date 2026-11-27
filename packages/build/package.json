@@ -1,0 +1,40 @@
+{
+  "name": "@micro-ky/build",
+  "version": "1.0.7",
+  "description": "应用打包底座：启动、webpack、PostCSS、站点图。不进 Module Federation 单例。",
+  "files": [
+    "scripts",
+    "eslint.config.mjs",
+    "postcss.h5.cjs",
+    "prettier.config.cjs",
+    "tsconfig.remote.json",
+    "versions.json",
+    "shared-manifest.json",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./versions.json": "./versions.json",
+    "./shared-manifest.json": "./shared-manifest.json",
+    "./eslint.config.mjs": "./eslint.config.mjs",
+    "./postcss.h5.cjs": "./postcss.h5.cjs",
+    "./prettier.config.cjs": "./prettier.config.cjs",
+    "./tsconfig.remote.json": "./tsconfig.remote.json",
+    "./scripts/*": "./scripts/*"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.22.0",
+    "@pmmmwh/react-refresh-webpack-plugin": "0.5.17",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.0.0",
+    "react-refresh": "0.17.0",
+    "react-refresh-typescript": "2.0.11",
+    "sharp": "^0.35.5",
+    "typescript-eslint": "^8.26.0"
+  }
+}

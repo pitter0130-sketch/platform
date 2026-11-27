@@ -1,0 +1,91 @@
+/* 子应用卡片。类名打包成 __CSS_PREFIX____*，避免和主应用/其他 remote 撞车。 */
+.wrap {
+  background: var(--mf-surface);
+  border: 1px solid var(--mf-border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--mf-shadow);
+}
+
+/* 站点 / 环境 / 运行模式小标签 */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 999px; /* px-to-viewport-ignore */
+  background: var(--mf-accent);
+  color: var(--mf-accent-contrast);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.logo {
+  width: 16px;
+  height: 16px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.shot {
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* 赛事卡片列表 */
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.item {
+  display: block;
+  padding: 12px;
+  border: 1px solid var(--mf-border);
+  border-radius: 12px;
+  color: var(--mf-text);
+  text-decoration: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+
+.tab {
+  color: var(--mf-text-muted);
+  text-decoration: none;
+
+  &.active {
+    color: var(--mf-accent);
+    font-weight: 600;
+  }
+}
+
+.pending {
+  margin: 0;
+  color: var(--mf-text-muted);
+  font-size: 13px;
+}
+
+.session {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--mf-text-muted);
+}
+
+.sessionBtn {
+  border: 1px solid var(--mf-border);
+  background: var(--mf-bg);
+  color: var(--mf-text);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}

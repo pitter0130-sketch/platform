@@ -1,0 +1,23 @@
+{
+  "title": "__TITLE_ZH__",
+  "desc": "__PKG_NAME__ · CSR · 路由拆包懒加载",
+  "item1": "示例条目 A",
+  "item2": "示例条目 B",
+  "api": "写死接口域名",
+  "apiLoading": "请求中…",
+  "apiOk": "nginx / mock 已通",
+  "apiFail": "未通（需 hosts + nginx，或独立打开本机 :__PORT__ 走 webpack 代理）",
+  "pageLoading": "页面加载中…",
+  "nav.home": "列表",
+  "nav.match": "详情",
+  "nav.odds": "赔率",
+  "nav.back": "返回列表",
+  "match.football": "详情 A。此页是独立 chunk，进详情才下载。",
+  "match.basketball": "详情 B。",
+  "match.kickoff": "时间：今晚 19:30",
+  "odds.1": "选项 1",
+  "odds.2": "选项 2",
+  "odds.3": "选项 3",
+  "bridge.toast": "__TITLE_ZH__发了一条通知",
+  "bridge.gotoActivity": "去活动"
+}

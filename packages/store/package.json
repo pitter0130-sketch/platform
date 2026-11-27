@@ -1,0 +1,56 @@
+{
+  "name": "@micro-ky/store",
+  "version": "1.0.0",
+  "description": "主子应用共享的 MobX 状态中心（auth / nav / ui / theme / lang），作为 MF singleton 运行。",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "default": "./dist/index.js"
+    },
+    "./auth": {
+      "types": "./dist/auth/index.d.ts",
+      "import": "./dist/esm/auth/index.js",
+      "default": "./dist/auth/index.js"
+    },
+    "./nav": {
+      "types": "./dist/nav/index.d.ts",
+      "import": "./dist/esm/nav/index.js",
+      "default": "./dist/nav/index.js"
+    },
+    "./ui": {
+      "types": "./dist/ui/index.d.ts",
+      "import": "./dist/esm/ui/index.js",
+      "default": "./dist/ui/index.js"
+    },
+    "./theme": {
+      "types": "./dist/theme/index.d.ts",
+      "import": "./dist/esm/theme/index.js",
+      "default": "./dist/theme/index.js"
+    },
+    "./lang": {
+      "types": "./dist/lang/index.d.ts",
+      "import": "./dist/esm/lang/index.js",
+      "default": "./dist/lang/index.js"
+    }
+  },
+  "dependencies": {
+    "mobx": "6.13.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  // 各包共用的 TS 基座。路径别名写在用到它的包里（h5-main 的 @/*）。
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    // 只认 node 类型，避免父目录其它 @types 污染
+    "types": ["node"]
+  },
+  "exclude": ["node_modules", "dist", ".next"]
+}

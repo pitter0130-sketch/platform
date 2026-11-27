@@ -1,0 +1,22 @@
+// 昼夜 / 品牌 mixin。主应用、子应用共用。
+// $brand 由构建 additionalData 按当前站点注入；未注入时保持 null，for-brand 全部跳过。
+
+$brand: null !default;
+
+@mixin theme-day {
+  :global(html[data-theme="day"]) & {
+    @content;
+  }
+}
+
+@mixin theme-night {
+  :global(html[data-theme="night"]) & {
+    @content;
+  }
+}
+
+@mixin for-brand($name) {
+  @if $brand == $name {
+    @content;
+  }
+}

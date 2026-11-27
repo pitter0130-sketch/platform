@@ -1,0 +1,28 @@
+{
+  "coreSingletons": [
+    "react",
+    "react-dom",
+    "i18next",
+    "react-i18next",
+    "mobx",
+    "mobx-react-lite",
+    "@micro-ky/store",
+    "@micro-ky/utils",
+    "react-router",
+    "swr"
+  ],
+  "componentSubpaths": [
+    "@micro-ky/components",
+    "@micro-ky/components/csr",
+    "@micro-ky/components/float-item",
+    "@micro-ky/components/header",
+    "@micro-ky/components/image",
+    "@micro-ky/components/input",
+    "@micro-ky/components/marquee",
+    "@micro-ky/components/modal",
+    "@micro-ky/components/popup",
+    "@micro-ky/components/tab-bar",
+    "@micro-ky/components/upload",
+    "@micro-ky/components/virtual-list"
+  ]
+}

@@ -1,0 +1,28 @@
+<!-- 子应用单独打开时的页面。绘制前先写 data-theme，避免主题闪一下。 -->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <script>
+      try {
+        var t = localStorage.getItem("mf-theme") || "day";
+        document.documentElement.setAttribute("data-theme", t);
+        document.documentElement.style.colorScheme = t === "day" ? "light" : "dark";
+      } catch (e) {}
+    </script>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="format-detection" content="telephone=no,email=no,address=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <title>__PKG_NAME__</title>
+  </head>
+  <body>
+    <!-- bootstrap.tsx 挂载点 -->
+    <div id="root"></div>
+  </body>
+</html>

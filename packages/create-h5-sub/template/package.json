@@ -1,0 +1,78 @@
+{
+  "name": "__PKG_NAME__",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "micro": {
+    "role": "remote",
+    "key": "__REMOTE_KEY__",
+    "mfName": "__MF_NAME__",
+    "cssPrefix": "__CSS_PREFIX__",
+    "port": __PORT__,
+    "title": "__TITLE_ZH__",
+    "titleEn": "__TITLE_EN__"
+  },
+  "scripts": {
+    "preinstall": "node ./scripts/use-registry.cjs ensure",
+    "本地开发、打包，启动如下面三个命令": "执行例如，pnpm run server --site=ayx --env=fat；pnpm build --site=ayx --env=fat；pnpm start --site=ayx --env=fat；",
+    "自定义端口联调": "子应用改端口：pnpm run server --site=ayx --env=fat --port=4001（或 PORT=4001 pnpm run server，不传用默认端口）；让主应用按新端口加载：在 h5-main 执行 REMOTE_PORTS='{\"__REMOTE_KEY__\":4001}' pnpm run server --site=ayx --env=fat",
+    "server": "node ./node_modules/@micro-ky/build/scripts/run-app.cjs --mode=server",
+    "build": "node ./node_modules/@micro-ky/build/scripts/run-app.cjs --mode=prod --build-only",
+    "start": "node ./node_modules/@micro-ky/build/scripts/run-app.cjs --mode=prod --skip-build",
+    "本地私有包调试": "执行pnpm sync:platform，自动将platform下的私有包同步到当前应用中，方便本地私有包调试",
+    "sync:platform": "node ./scripts/sync-platform.cjs",
+    "切换私有包下载地址，便于本地私有包开发": "执行 pnpm use:registry -- local或者 pnpm use:registry -- online",
+    "use:registry": "node ./scripts/use-registry.cjs",
+    "lint": "node ./node_modules/@micro-ky/build/scripts/lint.cjs",
+    "typecheck": "tsc --noEmit --pretty false",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@micro-ky/build": "^1.0.7",
+    "@micro-ky/components": "^1.0.0",
+    "@micro-ky/sites": "^1.0.8",
+    "@micro-ky/store": "^1.0.0",
+    "@micro-ky/utils": "^1.0.0",
+    "i18next": "^27.2.4",
+    "mobx": "6.13.7",
+    "mobx-react-lite": "4.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router": "^7.18.5",
+    "swr": "2.3.6"
+  },
+  "devDependencies": {
+    "@module-federation/enhanced": "0.7.6",
+    "@rspack/cli": "1.1.8",
+    "@rspack/core": "1.1.8",
+    "@rspack/plugin-react-refresh": "1.1.1",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "css-loader": "^6.11.0",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.1.1",
+    "postcss-px-to-viewport-8-plugin": "^1.2.5",
+    "prettier": "^3.10.1",
+    "react-refresh": "0.17.0",
+    "sass": "^1.108.2",
+    "sass-loader": "^17.1.0",
+    "typescript": "^5.8.3"
+  },
+  "volta": {
+    "node": "24.18.0",
+    "pnpm": "9.15.9"
+  },
+  "pnpm": {
+    "overrides": {
+      "@micro-ky/store": "^1.0.0",
+      "@micro-ky/utils": "^1.0.0",
+      "@micro-ky/build": "^1.0.7",
+      "@micro-ky/sites": "^1.0.8",
+      "@micro-ky/components": "^1.0.0"
+    }
+  }
+}

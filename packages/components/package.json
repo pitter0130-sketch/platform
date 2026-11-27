@@ -1,0 +1,104 @@
+{
+  "name": "@micro-ky/components",
+  "version": "1.0.0",
+  "description": "跨应用共享组件库：SiteImage、VirtualList 与 CSR 子应用路由壳（./csr）。",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "default": "./dist/index.js"
+    },
+    "./float-item": {
+      "types": "./dist/float-item/index.d.ts",
+      "import": "./dist/esm/float-item/index.js",
+      "default": "./dist/float-item/index.js"
+    },
+    "./header": {
+      "types": "./dist/header/index.d.ts",
+      "import": "./dist/esm/header/index.js",
+      "default": "./dist/header/index.js"
+    },
+    "./image": {
+      "types": "./dist/image/index.d.ts",
+      "import": "./dist/esm/image/index.js",
+      "default": "./dist/image/index.js"
+    },
+    "./input": {
+      "types": "./dist/input/index.d.ts",
+      "import": "./dist/esm/input/index.js",
+      "default": "./dist/input/index.js"
+    },
+    "./marquee": {
+      "types": "./dist/marquee/index.d.ts",
+      "import": "./dist/esm/marquee/index.js",
+      "default": "./dist/marquee/index.js"
+    },
+    "./modal": {
+      "types": "./dist/modal/index.d.ts",
+      "import": "./dist/esm/modal/index.js",
+      "default": "./dist/modal/index.js"
+    },
+    "./popup": {
+      "types": "./dist/popup/index.d.ts",
+      "import": "./dist/esm/popup/index.js",
+      "default": "./dist/popup/index.js"
+    },
+    "./tab-bar": {
+      "types": "./dist/tab-bar/index.d.ts",
+      "import": "./dist/esm/tab-bar/index.js",
+      "default": "./dist/tab-bar/index.js"
+    },
+    "./upload": {
+      "types": "./dist/upload/index.d.ts",
+      "import": "./dist/esm/upload/index.js",
+      "default": "./dist/upload/index.js"
+    },
+    "./virtual-list": {
+      "types": "./dist/virtual-list/index.d.ts",
+      "import": "./dist/esm/virtual-list/index.js",
+      "default": "./dist/virtual-list/index.js"
+    },
+    "./csr": {
+      "types": "./dist/csr/index.d.ts",
+      "import": "./dist/esm/csr/index.js",
+      "default": "./dist/csr/index.js"
+    }
+  },
+  "dependencies": {
+    "@micro-ky/utils": "workspace:^",
+    "@tanstack/react-virtual": "^3.13.12",
+    "react-router": "^7.18.5"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "swr": "^2.3.0"
+  },
+  "peerDependenciesMeta": {
+    "swr": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "^5.8.3"
+  }
+}

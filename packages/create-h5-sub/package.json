@@ -1,0 +1,25 @@
+{
+  "name": "@micro-ky/create-h5-sub",
+  "version": "1.0.0",
+  "description": "全局脚手架：任意目录生成 React CSR 微前端子应用（模版 h5-sub-demo）。",
+  "bin": {
+    "create-h5-sub": "./bin/create-h5-sub.mjs",
+    "micro-ky-create-sub": "./bin/create-h5-sub.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "volta": {
+    "node": "24.18.0",
+    "pnpm": "9.15.9"
+  }
+}

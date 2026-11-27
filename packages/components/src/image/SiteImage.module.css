@@ -1,0 +1,33 @@
+/* 缩略图铺在下面，原图加载完再盖上来。 */
+.wrap {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--mf-border);
+}
+
+/* 特异性为 0，使用处的 imgClassName 可以盖过宽高和 object-fit。 */
+:where(.img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb {
+  position: absolute;
+  inset: 0;
+  filter: blur(16px); /* px-to-viewport-ignore */
+  transform: scale(1.08);
+}
+
+.full,
+.fullReady {
+  position: relative;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.fullReady {
+  opacity: 1;
+}

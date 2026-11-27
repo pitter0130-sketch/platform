@@ -1,0 +1,50 @@
+/* yx 白天 / 黑夜。 */
+
+html:root[data-site][data-theme="day"] {
+  color-scheme: light;
+  --mf-bg: #e9f5fe;
+  --mf-surface: #ffffff;
+  --mf-text: #30383f;
+  --mf-text-muted: #606f7e;
+  --mf-border: #f1f3f5;
+  --mf-accent: #2599f8;
+  --mf-accent-contrast: #ffffff;
+  --home-text: #30383f;
+  --home-text-weak: #788b9d;
+  --home-text-primary: #2599f8;
+  --home-bg: #e9f5fe;
+  --home-layer: #ffffff;
+  --home-tabbar: #ffffffe5;
+  --home-divide: #f1f3f5;
+  --home-primary: #2599f8;
+  --home-primary-active: #1e7ac6;
+  --home-error: #f53f3f;
+  --home-overlay: #00000080;
+  --home-inverse: #ffffff;
+  --home-strong: #30383f;
+}
+
+html:root[data-site][data-theme="night"] {
+  color-scheme: dark;
+  --mf-bg: #1e2029;
+  --mf-surface: #30383f;
+  --mf-text: #ffffffe5;
+  --mf-text-muted: #ffffffb2;
+  --mf-border: #ffffff14;
+  --mf-accent: #1e7ac6;
+  --mf-accent-contrast: #ffffff;
+  --home-text: #ffffffe5;
+  --home-text-weak: #ffffff80;
+  --home-text-primary: #1e7ac6;
+  --home-bg: #1e2029;
+  --home-layer: #30383f;
+  --home-tabbar: #1e2029;
+  --home-divide: #ffffff14;
+  --home-primary: #1e7ac6;
+  --home-primary-active: #ffffffe5;
+  --home-error: #f53f3f;
+  --home-overlay: #00000080;
+  --home-inverse: #ffffff;
+  --home-strong: #ffffff;
+}
+

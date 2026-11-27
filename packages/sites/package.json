@@ -1,0 +1,63 @@
+{
+  "name": "@micro-ky/sites",
+  "version": "1.0.8",
+  "description": "站点目录、接口域名、本机端口表、主题变量/Provider 与共用图片（logo、favicon）。",
+  "files": [
+    "dist",
+    "favicon.ico",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "default": "./dist/index.js"
+    },
+    "./platform-map": {
+      "types": "./dist/platform-map.d.ts",
+      "import": "./dist/esm/platform-map.js",
+      "default": "./dist/platform-map.js"
+    },
+    "./ops-origins": {
+      "types": "./dist/ops-origins.d.ts",
+      "import": "./dist/esm/ops-origins.js",
+      "default": "./dist/ops-origins.js"
+    },
+    "./catalog-meta": {
+      "types": "./dist/catalog-meta.d.ts",
+      "import": "./dist/esm/catalog-meta.js",
+      "default": "./dist/catalog-meta.js"
+    },
+    "./app-ports": {
+      "types": "./dist/app-ports.d.ts",
+      "import": "./dist/esm/app-ports.js",
+      "default": "./dist/app-ports.js"
+    },
+    "./theme": {
+      "types": "./dist/theme/index.d.ts",
+      "import": "./dist/esm/theme/index.js",
+      "default": "./dist/theme/index.js"
+    },
+    "./theme/tokens.css": "./dist/theme/tokens.css",
+    "./theme/h5.css": "./dist/theme/h5.css",
+    "./theme/mixins.scss": "./dist/theme/mixins.scss",
+    "./theme/sites.css": "./dist/theme/sites.css",
+    "./theme/sites/*": "./dist/theme/sites/*",
+    "./favicon.ico": "./favicon.ico"
+  },
+  "dependencies": {
+    "@micro-ky/store": "workspace:^",
+    "@micro-ky/utils": "workspace:^"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,3 @@
+# 这个仓库自己的工作区。应用不在这里，它们从 Verdaccio 安装编好的包。
+packages:
+  - "packages/*"

@@ -1,0 +1,66 @@
+{
+  "name": "@micro-ky/utils",
+  "version": "1.0.0",
+  "description": "工具方法与运行时内核（纯工具函数 + MF 单例状态/事件/请求/i18n）。",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "registry": "http://127.0.0.1:4873",
+    "access": "public"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "default": "./dist/index.js"
+    },
+    "./helpers": {
+      "types": "./dist/helpers/index.d.ts",
+      "import": "./dist/esm/helpers/index.js",
+      "default": "./dist/helpers/index.js"
+    },
+    "./i18n": {
+      "types": "./dist/i18n/index.d.ts",
+      "import": "./dist/esm/i18n/index.js",
+      "default": "./dist/i18n/index.js"
+    },
+    "./events/bus": {
+      "types": "./dist/events/bus.d.ts",
+      "import": "./dist/esm/events/bus.js",
+      "default": "./dist/events/bus.js"
+    },
+    "./api-sign": {
+      "types": "./dist/api-sign/index.d.ts",
+      "default": "./dist/api-sign/index.js"
+    },
+    "./api-sign/sign_bg.wasm": "./dist/api-sign/sign_bg.wasm"
+  },
+  "peerDependencies": {
+    "i18next": "^27.0.1",
+    "mobx": "^6.13.0",
+    "mobx-react-lite": "^4.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-i18next": "^18.0.1",
+    "swr": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.3.0",
+    "i18next": "^27.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "^18.0.1",
+    "swr": "2.3.6",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@micro-ky/store": "workspace:^"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "__TITLE_EN__",
+  "desc": "__PKG_NAME__ · CSR · lazy route chunks",
+  "item1": "Sample item A",
+  "item2": "Sample item B",
+  "api": "Hardcoded API origin",
+  "apiLoading": "Requesting…",
+  "apiOk": "nginx / mock reachable",
+  "apiFail": "Unreachable (need hosts + nginx)",
+  "pageLoading": "Loading page…",
+  "nav.home": "List",
+  "nav.match": "Detail",
+  "nav.odds": "Odds",
+  "nav.back": "Back to list",
+  "match.football": "Detail A. This page is a separate chunk.",
+  "match.basketball": "Detail B.",
+  "match.kickoff": "Time 19:30",
+  "odds.1": "Option 1",
+  "odds.2": "Option 2",
+  "odds.3": "Option 3",
+  "bridge.toast": "__TITLE_EN__ sent a toast",
+  "bridge.gotoActivity": "Go to activity"
+}

@@ -1,0 +1,168 @@
+.root {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: pan-y;
+  overscroll-behavior-y: contain;
+  background: transparent;
+}
+
+.scroller {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  overflow: clip;
+}
+
+.row {
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* height:0 不占文档流；实际遮罩在 stickyStack */
+.stickySlot {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/*
+  不透明裁剪层：挡住底下滚过的 item；
+  overflow:hidden 让被顶走的二级头从一级底下滑走。
+  背景色可用 --vl-sticky-bg 与业务头背景对齐。
+*/
+.stickyStack {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--vl-sticky-bg, var(--home-layer, var(--mf-bg-elevated, #1a1a1a)));
+  will-change: transform, height;
+  backface-visibility: hidden;
+}
+
+.stickyBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: var(--vl-sticky-bg, var(--home-layer, var(--mf-bg-elevated, #1a1a1a)));
+  will-change: transform;
+  transition: none;
+  backface-visibility: hidden;
+}
+
+.header {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--mf-text-secondary, #667085);
+  background: var(--mf-bg-elevated, #f2f4f7);
+}
+
+.pullSlot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.pullInner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 100%;
+  padding-bottom: 10px;
+  color: var(--mf-text-secondary, #667085);
+  font-size: 13px;
+  line-height: 1;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--mf-border, #d0d5dd);
+  border-top-color: var(--mf-brand, #1570ef);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.spinnerSpin {
+  animation: mkVlSpin 0.7s linear infinite;
+}
+
+.arrow {
+  width: 12px;
+  height: 12px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.18s ease;
+}
+
+.arrowRelease {
+  transform: rotate(225deg);
+}
+
+.footerStatus {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 16px 20px;
+  color: var(--mf-text-secondary, #667085);
+  font-size: 13px;
+  line-height: 1;
+  background: transparent;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 24px 16px;
+  color: var(--mf-text-secondary, #667085);
+  font-size: 14px;
+}
+
+@keyframes mkVlSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}

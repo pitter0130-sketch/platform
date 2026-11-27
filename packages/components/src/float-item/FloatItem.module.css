@@ -1,0 +1,13 @@
+.item {
+  position: fixed;
+  right: 12px;
+  bottom: 80px;
+  z-index: var(--mf-float-item-z-index, 4);
+  pointer-events: auto;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.content {
+  position: relative;
+}
